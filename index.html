@@ -1,410 +1,222 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="description"
-      content="Orbitstation games is a wooden toy manufacturer"
-    />
-    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
-
-    <title>
-      OrbitStation LLC. Game Company - Proud to be a Quality USA Based Toy
-      Manufacturer.
-    </title>
-    <script type="text/javascript" src="scripts/javascript.js"></script>
-    <script type="text/javascript" src="scripts/Shopify.js"></script>
-    <link rel="stylesheet" href="menu.css" />
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Original wooden games, card games, and build-it-yourself kits from OrbitStation LLC.">
+    <meta name="theme-color" content="#202b55">
+    <title>OrbitStation | Games made for the table</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="original-product-copy.js" defer></script>
+    <script src="site.js" defer></script>
   </head>
   <body>
-    <div class="header">
-      <div class="logo-holder">
-        <img
-          alt="OrbitStation Logo"
-          class="logo"
-          src="images/logo/orbitstation-logo-dark-1px.svg"
-        />
-      </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <div class="hamberg-menu">
-        <label for="menu" tabindex="0">
-          <div class="hamberg-menu-icon">
-            <div></div>
-            <div></div>
-            <div></div>
+    <div class="online-game-banner">
+      <div class="online-game-banner-inner wrap">
+        <p><span class="online-game-banner-kicker">New online game</span> Mine-ore-Mine is ready to play.</p>
+        <a class="online-game-button" href="https://mineoremine.orbitstation.com/" target="_blank" rel="noopener noreferrer">Play Mine-ore-Mine <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner wrap">
+        <a class="brand" href="#top" aria-label="OrbitStation home">
+          <img src="assets/logo.svg" alt="" width="130" height="48">
+          <span>OrbitStation<span class="brand-suffix"> LLC</span></span>
+        </a>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a class="nav-contact" href="#contact">Get in touch</a>
+        </nav>
+      </div>
+      <div class="season-notice">
+        <p class="wrap"><span class="season-notice-star" aria-hidden="true">✦</span> As a seasonal cottage industry we will be open in 2027 from Oct 1 → Jan 15, <span id="season-countdown"></span> <span class="season-notice-star" aria-hidden="true">✦</span></p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-inner wrap">
+          <div class="hero-copy">
+            <p class="eyebrow light">Local Independent Toy Maker</p>
+            <h1 id="hero-title">New Classics with <strong>built in nostalgia.</strong></h1>
+            <p class="hero-lead">Real physical wooden and card games for you and your family.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#games">Explore the games</a>
+              <a class="text-link light-link" href="#instructions">Find instructions <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </label>
-        <input id="menu" type="checkbox" />
-
-        <ul class="top-menu" onclick="closeMenu()">
-          <li><a href="#assembled">Ready to Play</a></li>
-          <li><a href="#kits">Kits</a></li>
-          <li><a href="#downloads">Downloads</a></li>
-          <li><a href="#christmas">Christmas</a></li>
-          <li><a href="#aboutus">About</a></li>
-        </ul>
-      </div>
-    </div>
-
-    <!--                            ________________       -->
-    <!-- __________________________/   Assembled    \_____ -->
-    <div class="section shop" id="assembled">
-      <h2>Pre-Assembled Ready to Play</h2>
-
-      <!-- Shut The Box : assembled -->
-      <div class="pod" onclick="openPopUp('stb-built')">
-        <div class="imgHolder">
-          <img
-            alt="shut the box image 2"
-            src="/images/Assembled/shut-the-box/stb-2.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Shut-the-Box</h3>
-          <p>Assembled - $18.00 US</p>
-        </div>
-      </div>
-
-      <!-- Shut The Box : assembled -->
-      <div class="pod" onclick="openPopUp('sitn-built')">
-        <div class="imgHolder">
-          <img
-            alt="shut the box"
-            src="/images/Assembled/ships-in-the-night/sitn-1.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Yo-Ho Ships in the Night (2x)</h3>
-          <p>Assembled - $36.00 US ($18 each)</p>
-        </div>
-      </div>
-
-      <!-- Crevasse : assembled -->
-      <div class="pod" onclick="openPopUp('crevasse')">
-        <div class="imgHolder">
-          <img
-            alt="Crevasse"
-            src="images/Assembled/crevasse/20250228_122716.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Crevasse - A Climb to the Top</h3>
-          <p>Assembled - $18.00 US</p>
-        </div>
-      </div>
-
-      <!-- fundensity : assembled -->
-      <div class="pod" onclick="openPopUp('fun')">
-        <div class="imgHolder">
-          <img
-            alt="Fundensity-Four"
-            src="images/fundensity/20250208_165918.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Fundensity-Four© <br />Shut the box Edition</h3>
-          <p>Assembled - $72.00 US</p>
-        </div>
-      </div>
-
-      <!-- Fort-or-Fodder : cards -->
-      <div class="pod" onclick="openPopUp('fof-cards')">
-        <div class="imgHolder">
-          <img
-            alt="Fort or Fodder"
-            src="/images/Cards/FOF-Cards/20241017_221544.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Fort-or-Fodder Card Game</h3>
-          <p>52 Card Deck - $12.00 US</p>
-        </div>
-      </div>
-
-      <!-- Mine-ore-Mine : cards -->
-      <div class="pod" onclick="openPopUp('mom-cards')">
-        <div class="imgHolder">
-          <img
-            alt="Mine ore Mine"
-            src="/images/Cards/mom-cards/20250209_183914.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Mine-ore-Mine Card Game</h3>
-          <p>52 Card Deck - $12.00 US</p>
-        </div>
-      </div>
-    </div>
-
-    <!--                            ___________       -->
-    <!-- __________________________/   Kits    \_____ -->
-
-    <div class="section shop" id="kits">
-      <h2>Kits (Assemble Your Own Fun)</h2>
-
-      <!-- Shut The Box : kit -->
-      <div class="pod" onclick="openPopUp('stb-kit')">
-        <div class="imgHolder">
-          <img
-            alt="Shut the box"
-            src="/images/Assembled/shut-the-box/stb-6.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Shut-the-Box</h3>
-          <p>Kit - $16.00 US</p>
-        </div>
-      </div>
-
-      <!-- Fort or Fodder : kit -->
-      <div class="pod" onclick="openPopUp('fof-kit')">
-        <div class="imgHolder">
-          <img
-            alt="Fort or Fodder"
-            src="/images/Kits/fort-or-fodder/20250209_175653.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Fort-or-Fodder</h3>
-          <p>Kit - $18.00 US</p>
-        </div>
-      </div>
-
-      <!-- Mine-ore-Mine : kit -->
-      <div class="pod" onclick="openPopUp('mom-kit')">
-        <div class="imgHolder">
-          <img
-            alt="Mine ore Mine"
-            src="/images/Kits/mine-ore-mine/20250209_174643.jpg"
-          />
-        </div>
-        <div class="imgBar">
-          <h3>Mine-ore-Mine</h3>
-          <p>Kit - $18.00 US</p>
-        </div>
-      </div>
-    </div>
-
-    <!--                            ________________       -->
-    <!-- __________________________/   Downloads    \_____ -->
-
-    <div class="section downloads" id="downloads">
-      <h2>Downloads</h2>
-
-      <div class="pod">
-        <img
-          alt="Playing Cards"
-          src="/images/icons/playingcards.gif"
-          class="game-icons"
-        />
-        <h3>Playing Cards</h3>
-        <hr />
-        <a
-          href="instructions/build/playing-cards-build-instructions.pdf"
-          download
-          >Build Instructions</a
-        ><br />
-      </div>
-
-      <div class="pod">
-        <img
-          alt="shut the box"
-          src="/images/icons/stb.gif"
-          class="game-icons"
-        />
-        <h3>Shut the Box</h3>
-        <hr />
-        <a
-          href="instructions/play/shut the box-Game-instructions-small-cards-fold-4x.pdf"
-          download
-          >Play Instructions</a
-        ><br />
-        <a href="instructions/build/stb-build-instructions.pdf" download
-          >Build Instructions</a
-        ><br />
-      </div>
-
-      <div class="pod">
-        <img
-          alt="Mine ore mine"
-          src="/images/icons/mom.gif"
-          class="game-icons"
-        />
-        <h3>Mine-ore-Mine</h3>
-        <hr />
-        <a href="instructions/play/mom-play-instructions.pdf" download
-          >Play Instructions</a
-        ><br />
-        <a href="instructions/build/mom-build-instructions.pdf" download
-          >Build Instructions</a
-        ><br />
-      </div>
-
-      <div class="pod">
-        <img
-          alt="Fort or Fodder"
-          src="/images/icons/fof.gif"
-          class="game-icons"
-        />
-        <h3>Fort-Or-Fodder</h3>
-        <hr />
-        <a href="instructions/play/FoF-Game-instructions.pdf" download
-          >Play Instructions</a
-        ><br />
-        <a href="instructions/build/fof-build-instructions.pdf" download
-          >Build Instructions</a
-        ><br />
-      </div>
-
-      <div class="pod">
-        <img
-          alt="Ships in the Night"
-          src="/images/icons/yoho.gif"
-          class="game-icons"
-        />
-        <h3>YoHo-Ships in the Night</h3>
-        <hr />
-        <a href="instructions/play/sitn-big-instructions.pdf" download
-          >Display Size -Play Instructions</a
-        ><br />
-        <a
-          href="instructions/play/Yo-Ho-Game-instructions-small-cards-fold-4x.pdf"
-          download
-          >play Instructions</a
-        ><br />
-      </div>
-
-      <div class="pod">
-        <img
-          alt="Crevasse"
-          src="/images/icons/crevasse.gif"
-          class="game-icons"
-        />
-        <h3>Crevasse - A Climb to the top</h3>
-        <hr />
-        <a
-          href="instructions/play/Crevasse-Game-instructions-small-cards-fold-4x.pdf"
-          download
-          >Play Instructions</a
-        ><br />
-      </div>
-    </div>
-
-    <!--                            _____________       -->
-    <!-- __________________________/  Christmas  \_____ -->
-
-    <div class="section chritsmas" id="christmas">
-      <h2><a href="/Christmas_Countdown/index.html" target="_blank" class="xmassFullScreen">[FullScreen]</a></h2>
-      <iframe src="Christmas_Countdown/index.html" id="xmass"></iframe>
-    </div>
-
-    <!--                            __________       -->
-    <!-- __________________________/   About  \_____ -->
-
-    <div class="section aboutus" id="aboutus">
-      <h2>About</h2>
-      <h1>Orbitstation - Hand Crafted Wood Games</h1>
-      <div class="box">
-        <img alt="Made in USA Logo" src="images/usa.gif" class="aboutImage" />
-      </div>
-
-      <div class="box evenSpace">
-        <img
-          alt="orbitstation workshop"
-          src="/images/workshop/20250208_110653.jpg"
-          class="aboutImage-small"
-        />
-        <img
-          alt="orbitstation workshop"
-          src="/images/workshop/20250208_110912.jpg"
-          class="aboutImage-small"
-        />
-        <img
-          alt="orbitstation workshop"
-          src="/images/Kits/shut-the-box/20250208_093341.jpg"
-          class="aboutImage-small"
-        />
-      </div>
-
-      <div class="box">
-        <p>
-          I am so happy to be a toy maker. I create and design all of my games
-          from scratch. To accomplish this, I have had to learn Illustrator,
-          LightBurn, and Xtool Software. Over the past year I have been happy to be tooling up my Florida based workshop.
-        </p>
-        <br />
-        <p>
-          The final transformation, including the packaging, instructions,
-          artwork, design, laser cutting, and actual assembly, are done right
-          here in the USA.
-        </p>
-        <br />
-        <p>
-          However, parts of the XTool laser are from China, the raw wood is
-          Baltic Birch, and the raw cards are printed in Hong Kong. So, While I
-          can’t say “Made in the USA”, I am proud to be able to say “Designed,
-          Laser Cut and Assembled in the USA.
-        </p>
-        <br />
-        <p>
-          I am now proud to have my own registered trademark Orbitstation llc.
-          under this trade mark I am creating card games, hand-crafted wooden
-          toys, and fun print & play titles.
-        </p>
-        <br />
-        <p>
-          I have protected my designs/source files and artwork with Trademarks
-          and all the appropriate Copywrites© and LLC paper work. So please,
-          kindly think twice before trying to copy my stuff.
-        </p>
-        <br />
-        <br />
-        <a>Orbitstation LLC ®</a>
-        <p>Phone: (774) 479-2889</p>
-        <p>email: orbitstationtoys@gmail.com</p>
-      </div>
-    </div>
-
-    <!--                            _____________       -->
-    <!-- __________________________/   Pop Up    \_____ -->
-    <div class="grayFuzz hide" id="grayFuzz" onclick="closePopUp()"></div>
-    
-    <div id="closeBar" class="hide">
-      <div id="closeButton" onclick="closePopUp()">X</div>
-    </div>
-    
-    <div class="popup hide" id="popup">
-      <div class="popContent">
-        <h3 id="popupTitle">POP UP TITLE</h3>
-
-        <div class="lg-40col">
-          <img alt="large product" id="popupImage" src="images/blank.gif" />
-
-          <div id="popupMiniBar">
-            <!-- <img class="popupMiniThumb" src = "images/FOF-Cards/20241017_221522.jpg" /> -->
+          <div class="hero-visual">
+            <div class="hero-logo-badge" aria-hidden="true"><img src="assets/logo.svg" alt="" width="190" height="70"></div>
+            <span class="hero-spark" aria-hidden="true">✦</span>
+            <img src="assets/products/fundensity-four.jpg" alt="A wooden Fundensity-Four cabinet holding four games" width="500" height="375">
+            <div class="photo-label">
+              <svg class="photo-label-shape" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <path d="M 2 2 C 30 8, 70 8, 98 2 C 95 28, 95 72, 98 98 C 70 92, 30 92, 2 98 C 5 72, 5 28, 2 2 Z" fill="#fffaf2" stroke="#d9c8af" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <span>Featured game collection</span><strong>Fundensity-Four</strong>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div class="lg-60col">
-          <div class="shop-bar">
-            <a id="shopifyAdd" class="shopifyIcon" target="_blank" href="">
-              <img class="shopifyLogo" src="images/shopify.svg" />
-              <!-- <p class="shopifyText">Purchase on Shopify</p> -->
-              <div
-                class="shopifyText"
-                id="product-component-1741049410962"
-              ></div>
-              <p id="popupPrice">$ xx.xx US</p>
-            </a>
-          </div>
-
-          <p id="popupP1"></p>
-          <p id="popupP2"></p>
-          <p id="popupP3"></p>
-          <div id="downloadlinks"></div>
-        </div>
+      <div class="flag-band">
+        <p>Proudly Designed, Laser Cut and Assembled in the USA.</p>
       </div>
-    </div>
+
+      <section class="intro-band" aria-label="What we make">
+        <div class="wrap intro-grid">
+          <article class="intro-card">
+            <img src="assets/about/wood-pieces.jpg" alt="Laser cut wooden game pieces laid out on a cutting mat" width="500" height="375">
+            <div class="intro-card-copy"><h2>Original games</h2><p>Our Unique ideas deliver truly novel experiences.</p></div>
+          </article>
+          <article class="intro-card">
+            <img src="assets/about/wooden-dice-calipers.jpg" alt="Wooden dice being measured with digital calipers" width="667" height="500">
+            <div class="intro-card-copy"><h2>Laser-cut precision</h2><p>Clutch-fit pieces snap together. No glue required.</p></div>
+          </article>
+          <article class="intro-card">
+            <img src="assets/workshop.jpg" alt="The OrbitStation maker beside a laser cutter in the workshop" width="608" height="456">
+            <div class="intro-card-copy"><h2>Built in the workshop</h2><p>Designed and assembled in the USA</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog section-space wrap" id="games" aria-labelledby="games-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The collection</p>
+            <h2 id="games-title">Bespoke entertainment that delivers</h2>
+          </div>
+          <p>Choose from our expanding collection of games and kits.</p>
+        </div>
+        <div class="filter-widget">
+          <div class="filter-widget-header">
+            <div class="filter-widget-heading">
+              <span id="filter-label">Choose a game type</span>
+              <p id="result-count" class="result-count" aria-live="polite"></p>
+            </div>
+            <div class="filter-select-wrap">
+              <select id="game-type-select" class="filter-select" aria-labelledby="filter-label">
+                <option value="all">Show All</option>
+                <option value="ready">Pre-Assembled</option>
+                <option value="kits">DIY Kit</option>
+                <option value="cards">Card Games</option>
+              </select>
+            </div>
+          </div>
+          <div id="product-grid" class="product-grid"></div>
+          <section id="product-focus" class="product-focus" aria-labelledby="focus-heading" hidden>
+            <div class="focus-header">
+              <button id="focus-back" class="focus-back" type="button">← Return to all games</button>
+              <button id="focus-close" class="focus-close" type="button" aria-label="Close game details and return to all games">×</button>
+              <div class="focus-title-row">
+                <h3 id="focus-heading"><span>Focus:</span> <span id="focus-title"></span></h3>
+                <span id="focus-online-badge" class="focus-online-badge" hidden>Now online <span aria-hidden="true">✦</span></span>
+              </div>
+            </div>
+            <div class="focus-layout">
+              <div class="focus-gallery">
+                <div id="focus-image-frame" class="focus-image-frame">
+                  <img id="focus-image" src="assets/products/shut-the-box-assembled.jpg" alt="">
+                </div>
+                <div id="focus-thumbnails" class="focus-thumbnails" role="group" aria-label="Game photos"></div>
+              </div>
+              <div class="focus-copy">
+                <span id="focus-category" class="category-label"></span>
+                <div class="focus-shop-bar">
+                  <div class="focus-shopify">
+                    <img src="assets/shopify.svg" alt="Shopify" width="40" height="46">
+                    <div id="focus-shopify-button" class="focus-shopify-button"></div>
+                    <p id="focus-price"></p>
+                  </div>
+                  <a id="focus-shop" class="focus-shop-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+                </div>
+                <div id="focus-description"></div>
+                <a id="focus-online" class="online-game-button focus-online-link" href="https://mineoremine.orbitstation.com/" target="_blank" rel="noopener noreferrer" hidden>Play Mine-ore-Mine <span aria-hidden="true">↗</span></a>
+                <div id="focus-downloads" class="focus-downloads"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="seasonal section-space" id="christmas" aria-labelledby="christmas-title">
+        <div class="wrap seasonal-inner">
+          <div class="seasonal-copy">
+            <div>
+              <p class="eyebrow">Around the holidays</p>
+              <h2 id="christmas-title">Count down to Christmas.</h2>
+              <p>Make room for a game night while the big day gets closer.</p>
+            </div>
+            <a class="text-link" href="Christmas_Countdown/index.html" target="_blank" rel="noopener noreferrer">Open full countdown <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="countdown-stage">
+            <iframe class="countdown-frame" src="Christmas_Countdown/index.html" title="Original OrbitStation Christmas countdown" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="instructions section-space wrap" id="instructions" aria-labelledby="instructions-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Play &amp; build</p>
+            <h2 id="instructions-title">Keep the instructions close.</h2>
+          </div>
+          <p>Download the original play and build sheets for your game.</p>
+        </div>
+        <div class="instruction-grid">
+          <article class="instruction-card"><img src="assets/icons/stb.gif" alt="Line drawing of three dice" width="400" height="465" loading="lazy"><h3>Shut-the-Box</h3><a href="assets/instructions/shut-the-box-play.pdf" download>Play instructions</a><a href="assets/instructions/shut-the-box-build.pdf" download>Build instructions</a></article>
+          <article class="instruction-card"><img src="assets/icons/mom.gif" alt="Line drawing of a shovel and pickaxe" width="400" height="465" loading="lazy"><h3>Mine-ore-Mine</h3><a href="assets/instructions/mine-ore-mine-play.pdf" download>Play instructions</a><a href="assets/instructions/mine-ore-mine-build.pdf" download>Build instructions</a></article>
+          <article class="instruction-card"><img src="assets/icons/fof.gif" alt="Line drawing of a fort defender" width="400" height="465" loading="lazy"><h3>Fort-or-Fodder</h3><a href="assets/instructions/fort-or-fodder-play.pdf" download>Play instructions</a><a href="assets/instructions/fort-or-fodder-build.pdf" download>Build instructions</a></article>
+          <article class="instruction-card"><img src="assets/icons/yoho.gif" alt="Line drawing of a compass rose" width="400" height="465" loading="lazy"><h3>Yo-Ho Ships in the Night</h3><a href="assets/instructions/yo-ho-play.pdf" download>Play instructions</a><a href="assets/instructions/yo-ho-display-play.pdf" download>Display-size instructions</a></article>
+          <article class="instruction-card"><img src="assets/icons/crevasse.gif" alt="Line drawing of a climber in a crevasse" width="400" height="465" loading="lazy"><h3>Crevasse</h3><a href="assets/instructions/crevasse-play.pdf" download>Play instructions</a></article>
+          <article class="instruction-card"><img src="assets/icons/playingcards.gif" alt="Line drawings of the four playing card suits" width="400" height="465" loading="lazy"><h3>Playing cards</h3><a href="assets/instructions/playing-cards-build.pdf" download>Build instructions</a></article>
+        </div>
+      </section>
+
+      <section class="workshop section-space" id="workshop" aria-labelledby="workshop-title">
+        <div class="wrap workshop-inner">
+          <div class="workshop-photo-stack">
+            <img src="assets/workshop.jpg" alt="OrbitStation's toy maker beside a laser cutter in the workshop" loading="lazy" width="640" height="480">
+            <img src="assets/about/wooden-dice-calipers.jpg" alt="Laser cut wooden dice being measured with calipers" loading="lazy" width="667" height="500">
+            <img src="assets/about/wood-pieces.jpg" alt="Wooden Shut-the-Box pieces laid out before assembly" loading="lazy" width="500" height="375">
+          </div>
+          <div class="workshop-copy">
+            <p class="eyebrow">Behind the games</p>
+            <h2 id="workshop-title">Handcrafted wood games, made from scratch.</h2>
+            <p>I love being a toy maker. I create and design my games from the ground up, and I have spent the past year building out my Florida workshop. Learning Illustrator, LightBurn, and xTool software has been part of bringing each idea to the table.</p>
+            <p>The artwork, packaging, instructions, game design, laser cutting, and final assembly all come together here in the USA.</p>
+            <p>The materials and equipment have a wider journey: I use Baltic birch, cards printed in Hong Kong, and an xTool laser with parts from China. That is why I say the games are designed, laser cut, and assembled in the USA.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-space" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-inner">
+          <div class="contact-copy">
+            <p class="eyebrow light">Questions or custom orders?</p>
+            <h2 id="contact-title">Let's talk games.</h2>
+            <p>Ask about a product, a kit, or an order directly with OrbitStation.</p>
+            <address class="contact-details">
+              <strong class="contact-company">OrbitStation LLC</strong>
+              <div><span>Phone</span><a href="tel:+17744792889">(774) 479-2889</a></div>
+              <div><span>Email</span><a href="mailto:orbitstationtoys@gmail.com">orbitstationtoys@gmail.com</a></div>
+            </address>
+            <img class="contact-usa-badge" src="assets/gallery/images/usa.gif" alt="Designed, assembled, and laser cut in the USA badge" width="400" height="400" loading="lazy">
+          </div>
+          <form id="contact-form" class="contact-form" action="mailto:orbitstationtoys@gmail.com" method="post" enctype="text/plain">
+            <div class="contact-field-row">
+              <label>Your name<input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+              <label>Your email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+            </div>
+            <label>Subject<input name="subject" type="text" maxlength="120" required></label>
+            <label>Message<textarea name="message" rows="6" maxlength="2000" required></textarea></label>
+            <button class="button button-dark" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+            <small>This opens your email app with a draft. Review it there, then press Send.</small>
+          </form>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
